@@ -1,0 +1,64 @@
+{
+  "source": "Actual NoticeDiff localhost comparison responses; fictional inputs entered as text for this run. Separate web smoke test exercised Tesseract with the PNGs.",
+  "responses": {
+    "clear": {
+      "rows": [
+        {
+          "course": "CS301",
+          "status": "Changed",
+          "changes": [
+            "Time: 14:00 → 15:00",
+            "Room: Lab 2 → Lab 4"
+          ],
+          "reason": ""
+        },
+        {
+          "course": "CS305",
+          "status": "Unchanged",
+          "changes": [],
+          "reason": ""
+        }
+      ],
+      "warnings": [],
+      "section": "A"
+    },
+    "reordered": {
+      "rows": [
+        {
+          "course": "CS301",
+          "status": "Unchanged",
+          "changes": [],
+          "reason": ""
+        },
+        {
+          "course": "CS305",
+          "status": "Unchanged",
+          "changes": [],
+          "reason": ""
+        }
+      ],
+      "warnings": [],
+      "section": "A"
+    },
+    "cropped": {
+      "rows": [
+        {
+          "course": "CS301",
+          "status": "Check source",
+          "changes": [
+            "Time: 14:00 → 15:00"
+          ],
+          "reason": "Unverified: room"
+        },
+        {
+          "course": "CS305",
+          "status": "Unchanged",
+          "changes": [],
+          "reason": ""
+        }
+      ],
+      "warnings": [],
+      "section": "A"
+    }
+  }
+}
